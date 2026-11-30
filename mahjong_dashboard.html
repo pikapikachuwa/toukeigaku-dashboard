@@ -67,7 +67,7 @@ body{font-family:'Helvetica Neue',Arial,'Hiragino Sans',sans-serif;background:#f
 <div class="dash-header">
   <div>
     <span class="dash-title">🀄 統計学WG 戦績ダッシュボード</span>
-    <span class="dash-meta">200半荘 ／ 29活動日 ／ 最終更新 2026/11/21</span>
+    <span class="dash-meta">211半荘 ／ 30活動日 ／ 最終更新 2026/11/28</span>
   </div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;">
     <a href="player_pages.html" style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#fff;background:#333;padding:6px 14px;border-radius:20px;text-decoration:none;white-space:nowrap;">個人・同卓分析はこちら →</a>
@@ -158,10 +158,10 @@ const MEMBER_ORDER = ['土岐','矢嶋','藤木','松林','鹿山','岡崎','大
 const DATA = [
   {name:'土岐',games:148,avgRank:2.4054,topRate:27.70,renRate:56.08,avoidRate:75.68,lastRate:24.32,plusRate:53.38,stdDev:49.35,avgPts1st:72.80,avgPts4th:-55.67,totalPts:835,ptsPerGame:5.64,maxPts:133,minPts:-78,recent20AvgRank:2.3000,r1:41,r2:42,r3:29,r4:36},
   {name:'藤木',games:30,avgRank:2.5667,topRate:30.00,renRate:43.33,avoidRate:70.00,lastRate:30.00,plusRate:43.33,stdDev:57.19,avgPts1st:71.00,avgPts4th:-65.44,totalPts:-70,ptsPerGame:-2.33,maxPts:130,minPts:-108,recent20AvgRank:2.5500,r1:9,r2:4,r3:8,r4:9},
-  {name:'鹿山',games:81,avgRank:2.2963,topRate:28.40,renRate:55.56,avoidRate:86.42,lastRate:13.58,plusRate:53.09,stdDev:41.95,avgPts1st:65.57,avgPts4th:-52.73,totalPts:680,ptsPerGame:8.40,maxPts:90,minPts:-79,recent20AvgRank:2.4000,r1:23,r2:22,r3:25,r4:11},
-  {name:'河井',games:77,avgRank:2.6104,topRate:19.48,renRate:42.86,avoidRate:76.62,lastRate:23.38,plusRate:42.86,stdDev:41.98,avgPts1st:60.93,avgPts4th:-58.50,totalPts:-580,ptsPerGame:-7.53,maxPts:79,minPts:-96,recent20AvgRank:2.6000,r1:15,r2:18,r3:26,r4:18},
-  {name:'松林',games:99,avgRank:2.3333,topRate:31.31,renRate:58.59,avoidRate:76.77,lastRate:23.23,plusRate:56.57,stdDev:48.06,avgPts1st:68.94,avgPts4th:-55.35,totalPts:788,ptsPerGame:7.96,maxPts:84,minPts:-76,recent20AvgRank:1.9500,r1:31,r2:27,r3:18,r4:23},
-  {name:'岡崎',games:111,avgRank:2.6667,topRate:15.32,renRate:47.75,avoidRate:70.27,lastRate:29.73,plusRate:44.14,stdDev:43.53,avgPts1st:70.76,avgPts4th:-56.85,totalPts:-881,ptsPerGame:-7.94,maxPts:102,minPts:-88,recent20AvgRank:2.4500,r1:17,r2:36,r3:25,r4:33},
+  {name:'鹿山',games:92,avgRank:2.2609,topRate:30.43,renRate:57.61,avoidRate:85.87,lastRate:14.13,plusRate:55.43,stdDev:43.50,avgPts1st:67.14,avgPts4th:-52.69,totalPts:966,ptsPerGame:10.50,maxPts:106,minPts:-79,recent20AvgRank:2.3500,r1:28,r2:25,r3:26,r4:13},
+  {name:'河井',games:88,avgRank:2.6250,topRate:19.32,renRate:43.18,avoidRate:75.00,lastRate:25.00,plusRate:43.18,stdDev:42.61,avgPts1st:60.88,avgPts4th:-59.73,totalPts:-740,ptsPerGame:-8.41,maxPts:79,minPts:-96,recent20AvgRank:2.8000,r1:17,r2:21,r3:28,r4:22},
+  {name:'松林',games:110,avgRank:2.3909,topRate:29.09,renRate:56.36,avoidRate:75.45,lastRate:24.55,plusRate:53.64,stdDev:47.61,avgPts1st:69.28,avgPts4th:-54.33,totalPts:617,ptsPerGame:5.61,maxPts:84,minPts:-76,recent20AvgRank:2.6000,r1:32,r2:30,r3:21,r4:27},
+  {name:'岡崎',games:122,avgRank:2.6393,topRate:16.39,renRate:47.54,avoidRate:72.13,lastRate:27.87,plusRate:44.26,stdDev:43.57,avgPts1st:70.30,avgPts4th:-56.79,totalPts:-836,ptsPerGame:-6.85,maxPts:102,minPts:-88,recent20AvgRank:2.3000,r1:20,r2:38,r3:30,r4:34},
   {name:'大塚',games:115,avgRank:2.6957,topRate:21.74,renRate:39.13,avoidRate:69.57,lastRate:30.43,plusRate:39.13,stdDev:47.13,avgPts1st:66.40,avgPts4th:-57.71,totalPts:-915,ptsPerGame:-7.96,maxPts:143,minPts:-102,recent20AvgRank:3.2500,r1:25,r2:20,r3:35,r4:35},
   {name:'矢嶋',games:94,avgRank:2.5638,topRate:26.60,renRate:47.87,avoidRate:69.15,lastRate:30.85,plusRate:46.81,stdDev:48.85,avgPts1st:65.80,avgPts4th:-57.93,totalPts:-193,ptsPerGame:-2.05,maxPts:98,minPts:-97,recent20AvgRank:2.6500,r1:25,r2:20,r3:20,r4:29},
   {name:'本井',games:45,avgRank:2.2667,topRate:31.11,renRate:55.56,avoidRate:86.67,lastRate:13.33,plusRate:46.67,stdDev:45.87,avgPts1st:68.86,avgPts4th:-56.00,totalPts:336,ptsPerGame:7.47,maxPts:92,minPts:-77,recent20AvgRank:2.1000,r1:14,r2:11,r3:14,r4:6},
@@ -196,6 +196,7 @@ const TREND = [
   {date:'2026/10/31', '土岐':777, '藤木':-98, '鹿山':713, '河井':-580, '松林':502, '岡崎':-832, '大塚':-670, '矢嶋':-148, '本井':336},
   {date:'2026/11/16', '土岐':777, '藤木':-70, '鹿山':713, '河井':-580, '松林':607, '岡崎':-920, '大塚':-670, '矢嶋':-193, '本井':336},
   {date:'2026/11/21', '土岐':835, '藤木':-70, '鹿山':680, '河井':-580, '松林':788, '岡崎':-881, '大塚':-915, '矢嶋':-193, '本井':336},
+  {date:'2026/11/28', '土岐':835, '藤木':-70, '鹿山':966, '河井':-740, '松林':617, '岡崎':-836, '大塚':-915, '矢嶋':-193, '本井':336},
 ];
 const MEMBERS = ['土岐','藤木','鹿山','河井','松林','岡崎','大塚','矢嶋','本井'];
 const COLORS  = ['#4a90d9','#e67e22','#aaaaaa','#e8c830','#9b59b6','#27ae60','#e74c3c','#c0392b','#f39c12'];
@@ -330,10 +331,10 @@ function renderTable(sortKey, btn){
 const RANK_DATA = {
   '土岐': {inheritPt:954,s3Pt:1493,totalPt:2447,ptg:10.1,s3Games:148},
   '藤木': {inheritPt:16,s3Pt:-271,totalPt:-255,ptg:-9.0,s3Games:30},
-  '鹿山': {inheritPt:737,s3Pt:1914,totalPt:2651,ptg:23.6,s3Games:81},
-  '河井': {inheritPt:-915,s3Pt:-849,totalPt:-1764,ptg:-11.0,s3Games:77},
-  '松林': {inheritPt:341,s3Pt:1712,totalPt:2053,ptg:17.3,s3Games:99},
-  '岡崎': {inheritPt:405,s3Pt:-1914,totalPt:-1509,ptg:-17.2,s3Games:111},
+  '鹿山': {inheritPt:737,s3Pt:2490,totalPt:3227,ptg:27.1,s3Games:92},
+  '河井': {inheritPt:-915,s3Pt:-1141,totalPt:-2056,ptg:-13.0,s3Games:88},
+  '松林': {inheritPt:341,s3Pt:1238,totalPt:1579,ptg:11.3,s3Games:110},
+  '岡崎': {inheritPt:405,s3Pt:-1725,totalPt:-1320,ptg:-14.1,s3Games:122},
   '大塚': {inheritPt:-1100,s3Pt:-2470,totalPt:-3570,ptg:-21.5,s3Games:115},
   '矢嶋': {inheritPt:-314,s3Pt:-780,totalPt:-1094,ptg:-8.3,s3Games:94},
   '本井': {inheritPt:-119,s3Pt:1166,totalPt:1047,ptg:25.9,s3Games:45}
